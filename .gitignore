@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+notebook/.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+model_artifact/
+*.tar.gz
+
+# Claude Code
+CLAUDE.md
+.claude/
+.claudeignore
+
+# Secrets - never commit tokens
+.env
+.env.*
+*.pem
+*.key
